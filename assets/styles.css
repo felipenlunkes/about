@@ -525,6 +525,10 @@ header nav ul li a:hover {
   border-radius: 10px;
 }
 
+.projeto-item img.logo-inteiro {
+  object-fit: contain;
+}
+
 .projeto-item h3 {
   margin-top: 16px;
   font-size: 1.2rem;
