@@ -174,17 +174,17 @@
         <div class="projeto-item">
           <img
             class="logo-inteiro"
-            src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo.png"
+            src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo-planet.png"
             alt="Hexagonix"
           />
           <h3>Hexagonix</h3>
           <p>
-            Hexagonix is a Unix-like operating system, written from scratch in
-            <strong>x86 Assembly</strong> language. It is built on top of
-            <strong>Hexagon</strong>, a simple and lightweight monolithic kernel
-            with support for protected mode (32-bit), device interface, and
-            FAT16 file system (read and write). Compatible with old hardware
-            (1999 onwards) and newer.
+            A new Unix-like operating system, written from scratch entirely in
+            <strong>x86 Assembly</strong>. It runs on <strong>Hexagon</strong>,
+            its own kernel with <strong>preemptive multitasking</strong>, paged
+            memory and programs isolated in user mode. It has virtual terminals,
+            multi-user login, ATA and AHCI drivers and dozens of Unix-style
+            utilities. It runs on anything from 1999 machines to current PCs.
           </p>
           <a
             href="https://github.com/hexagonix"
@@ -1002,7 +1002,7 @@
           <div class="timeline-card-projetos">
             <div class="timeline-img">
               <img
-                src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo.png"
+                src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo-planet.png"
                 alt="Hexagonix"
               />
             </div>
@@ -1012,12 +1012,29 @@
               <div class="cargo-descricao">
                 <p>
                   Hexagonix is a new Unix-like operating system, written from
-                  scratch in
-                  <strong>x86 Assembly</strong> language. It is built on top of
-                  <strong>Hexagon</strong>, a simple and lightweight monolithic
-                  kernel with support for protected mode (32-bit), device
-                  interface, and FAT16 file system (read and write). Compatible
-                  with old hardware (1999 onwards) and current.
+                  scratch entirely in <strong>x86 Assembly</strong>. Every part
+                  was written by hand, from the bootloader
+                  (<strong>HBoot</strong>) to the kernel
+                  (<strong>Hexagon</strong>), along with the libraries and the
+                  applications.
+                </p>
+                <p>
+                  Hexagon is a 32-bit monolithic kernel with <strong>preemptive
+                  multitasking</strong>, paged memory and protection between
+                  processes. Every program runs isolated in user mode (ring 3),
+                  and a crash takes down only that program, not the system. It
+                  has its own drivers for <strong>ATA and AHCI</strong> disks,
+                  <strong>ACPI</strong> shutdown, a FAT16 file system with read
+                  and write support, mounting of several disks and a
+                  BSD-inspired device model with <strong>/dev</strong>.
+                </p>
+                <p>
+                  On top of that, the system offers 8 <strong>virtual
+                  terminals</strong>, pseudoterminals, multi-user login with
+                  protected passwords, sudo and su, and dozens of Unix-style
+                  utilities such as sh, ls, ps, top, man and dmesg. It also has
+                  a compositor that shows terminals in windows. It runs on
+                  anything from 1999 machines to current PCs.
                 </p>
               </div>
               <button

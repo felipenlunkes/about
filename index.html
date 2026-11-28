@@ -181,17 +181,18 @@
         <div class="projeto-item">
           <img
             class="logo-inteiro"
-            src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo.png"
+            src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo-planet.png"
             alt="Hexagonix"
           />
           <h3>Hexagonix</h3>
           <p>
-            O Hexagonix é um sistema operacional Unix-like, escrito do zero em
-            linguagem <strong>Assembly x86</strong>. Ele é construído sobre o
-            <strong>Hexagon</strong>, um núcleo (kernel) monolítico simples e
-            leve, com suporte a modo protegido (32 bits), interface de
-            dispositivos e sistema de arquivos FAT16 (leitura e escrita).
-            Compatível com hardware antigo (1999 em diante) e mais atual.
+            Um sistema operacional Unix-like novo, escrito do zero e
+            inteiramente em <strong>Assembly x86</strong>. Ele roda sobre o
+            <strong>Hexagon</strong>, um kernel próprio com <strong>multitarefa
+            preemptiva</strong>, memória paginada e programas isolados em modo
+            usuário. Tem terminais virtuais, login multiusuário, drivers ATA e
+            AHCI e dezenas de utilitários no estilo Unix. Roda de máquinas de
+            1999 a PCs atuais.
           </p>
           <a
             href="https://github.com/hexagonix"
@@ -1017,7 +1018,7 @@
           <div class="timeline-card-projetos">
             <div class="timeline-img">
               <img
-                src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo.png"
+                src="https://raw.githubusercontent.com/hexagonix/Doc/refs/heads/main/Img/hexagonix-logo-planet.png"
                 alt="Hexagonix"
               />
             </div>
@@ -1026,14 +1027,30 @@
               <h3>Hexagonix</h3>
               <div class="cargo-descricao">
                 <p>
-                  O Hexagonix é um novo sistema operacional Unix-like, escrito
-                  do zero em linguagem
-                  <strong>Assembly x86</strong>. Ele é construído sobre o
-                  <strong>Hexagon</strong>, um núcleo (kernel) monolítico
-                  simples e leve, com suporte a modo protegido (32 bits),
-                  interface de dispositivos e sistema de arquivos FAT16 (leitura
-                  e escrita). Compatível com hardware antigo (1999 em diante) e
-                  atual.
+                  O Hexagonix é um sistema operacional Unix-like novo, escrito
+                  do zero e inteiramente em <strong>Assembly x86</strong>. Cada
+                  parte foi escrita à mão, do carregador de inicialização
+                  (<strong>HBoot</strong>) ao kernel (<strong>Hexagon</strong>),
+                  passando pelas bibliotecas e pelos aplicativos.
+                </p>
+                <p>
+                  O Hexagon é um kernel monolítico de 32 bits com
+                  <strong>multitarefa preemptiva</strong>, memória paginada e
+                  proteção entre processos. Cada programa roda isolado em modo
+                  usuário (ring 3), e uma falha derruba só aquele programa, não
+                  o sistema. Ele tem drivers próprios para discos <strong>ATA e
+                  AHCI</strong>, desligamento por <strong>ACPI</strong>, sistema
+                  de arquivos FAT16 com leitura e escrita, montagem de vários
+                  discos e um modelo de dispositivos inspirado no BSD, com
+                  <strong>/dev</strong>.
+                </p>
+                <p>
+                  Por cima disso, o sistema oferece 8 <strong>terminais
+                  virtuais</strong>, pseudoterminais, login multiusuário com
+                  senhas protegidas, sudo e su, e dezenas de utilitários no
+                  estilo Unix, como sh, ls, ps, top, man e dmesg. Também já tem
+                  um compositor de terminais em janelas. Roda tanto em máquinas
+                  de 1999 quanto em PCs atuais.
                 </p>
               </div>
               <button
