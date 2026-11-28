@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 64 64" width="64" height="64">
+  <g inkscape:groupmode="layer" inkscape:label="janela">
+    <rect x="2" y="2" width="60" height="60" rx="12" fill="#2a2118"/>
+    <path d="M2 14 V12 a10 10 0 0 1 10 -10 H52 a10 10 0 0 1 10 10 V14 Z" fill="#4a3620"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="botoes">
+    <circle cx="38" cy="8.5" r="2.4" fill="#754e12"/>
+    <circle cx="45.5" cy="8.5" r="2.4" fill="#9c6c26"/>
+    <circle cx="53" cy="8.5" r="2.4" fill="#e0a752"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="prompt">
+    <path d="M12 30 L20 37 L12 44" fill="none" stroke="#e0a752" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path fill="#f3e6d0" d="M35.57 47L35.57 47Q35.12 47 34.76 46.66Q34.40 46.33 34.40 45.78L34.40 45.78L34.40 36.42L33.36 36.42Q32.86 36.42 32.55 36.13Q32.24 35.84 32.24 35.41L32.24 35.41Q32.24 34.93 32.55 34.64Q32.86 34.35 33.36 34.35L33.36 34.35L34.40 34.35L34.40 33.94Q34.40 32.22 35.08 30.94Q35.76 29.67 36.99 28.96Q38.21 28.26 39.82 28.26L39.82 28.26Q40.35 28.26 40.70 28.57Q41.04 28.88 41.04 29.36L41.04 29.36Q41.04 29.82 40.70 30.14Q40.35 30.46 39.82 30.46L39.82 30.46Q38.93 30.46 38.26 30.87Q37.59 31.28 37.22 32Q36.84 32.72 36.84 33.70L36.84 33.70L36.84 34.35L39.29 34.35Q39.80 34.35 40.11 34.64Q40.42 34.93 40.42 35.41L40.42 35.41Q40.42 35.84 40.11 36.13Q39.80 36.42 39.29 36.42L39.29 36.42L36.84 36.42L36.84 45.78Q36.84 46.33 36.51 46.66Q36.17 47 35.57 47ZM46.13 47L46.08 47Q45.03 47 44.21 46.42Q43.40 45.85 42.94 44.85Q42.48 43.86 42.48 42.56L42.48 42.56L42.48 29.46Q42.48 28.93 42.82 28.59Q43.16 28.26 43.68 28.26L43.68 28.26Q44.21 28.26 44.55 28.59Q44.88 28.93 44.88 29.46L44.88 29.46L44.88 42.56Q44.88 43.45 45.22 44.02Q45.56 44.60 46.08 44.60L46.08 44.60L46.68 44.60Q47.16 44.60 47.46 44.94Q47.76 45.27 47.76 45.80L47.76 45.80Q47.76 46.33 47.31 46.66Q46.85 47 46.13 47L46.13 47Z"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="prompt editável" style="display:none">
+    <text x="40" y="47" text-anchor="middle" font-family="Comfortaa" font-weight="700" font-size="24" fill="#f3e6d0">fl</text>
+  </g>
+</svg>
