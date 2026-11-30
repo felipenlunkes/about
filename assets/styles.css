@@ -527,6 +527,9 @@ header nav ul li a:hover {
 
 .projeto-item img.logo-inteiro {
   object-fit: contain;
+  /* preenche as sobras com a cor de fundo da própria imagem, definida no
+     elemento via style="--fundo-img: <cor>" */
+  background-color: var(--fundo-img, transparent);
 }
 
 .projeto-item h3 {
