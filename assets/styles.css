@@ -41,6 +41,8 @@ Licenciado sob licença BSD-3-Clause. Veja o arquivo LICENSE para mais informaç
   --shadow: 0 16px 32px -20px rgba(42, 36, 29, 0.35);
   --nav-h: 76px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Fundo dos logos de projetos, igual nos dois temas */
+  --logo-bg: #fffdf8;
 }
 
 /* Tema escuro: segue o padrão do dispositivo por padrão (prefers-color-scheme).
@@ -525,11 +527,15 @@ header nav ul li a:hover {
   border-radius: 10px;
 }
 
+/* Logos transparentes, marcados com logo-inteiro. A cor de fundo pode ser
+   trocada na imagem com style="--fundo-img: <cor>" */
+.projeto-item img.logo-inteiro,
+.timeline-img img.logo-inteiro {
+  background-color: var(--fundo-img, var(--logo-bg));
+}
+
 .projeto-item img.logo-inteiro {
   object-fit: contain;
-  /* preenche as sobras com a cor de fundo da própria imagem, definida no
-     elemento via style="--fundo-img: <cor>" */
-  background-color: var(--fundo-img, transparent);
 }
 
 .projeto-item h3 {
@@ -802,6 +808,12 @@ header nav ul li a:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+/* Logo inteiro, com folga para não ser cortado pelo círculo */
+.timeline-img img.logo-inteiro {
+  object-fit: contain;
+  padding: 10px;
 }
 
 .timeline-content {
